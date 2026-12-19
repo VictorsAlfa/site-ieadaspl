@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assembleia de Deus - Ministério Anápolis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   <link rel="icon" type="image/webp" href="img/logo.webp">
+</head>
+
+<body>
+    <!-- BLOCO 2: CABEÇALHO E NAVEGAÇÃO -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="img/logo.webp" alt="Logo da Assembleia de Deus de Anápolis" class="logo-img">
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#mensagem">Mensagem</a></li>
+                    <li><a href="#programacao">Programação</a></li>
+                    <li><a href="#ministerios">Ministérios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BLOCO 3: SEÇÃO PRINCIPAL (HERO) -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="subtitulo-topo">Igreja Evangélica Assembleia de Deus</span>
+            <h1>Ministério de Anápolis</h1>
+            <p>Seja bem-vindo à nossa comunidade de fé e adoração.</p>
+            <div class="hero-botoes">
+                <a href="#programacao" class="btn btn-primario">Horários de Cultos</a>
+                <a href="#contato" class="btn btn-secundario">Entre em Contato</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 4: SEÇÃO INSTITUCIONAL (SOBRE NÓS) -->
+    <section id="sobre" class="secao secao-clara">
+        <div class="container grid-duas-colunas">
+            <div class="sobre-imagem">
+                <img src="img/sobre-igreja.jpeg" alt="Brasão da Assembleia de Deus Ministério de Anápolis">
+            </div>
+
+            <div class="sobre-texto">
+                <span class="tag-secao">Sobre Nós</span>
+                <h2>Conheça Nossa História</h2>
+                <p>A Assembleia de Deus Ministério de Anápolis (IEADA) é uma igreja evangélica pentecostal sediada em
+                    Anápolis, Goiás, com forte presença em todo o Brasil e frentes missionárias em outros países.</p>
+                <p>A presença da Assembleia de Deus em Anápolis começou oficialmente em 5 de março de 1940, com o
+                    diácono Antônio Moreira, realizando cultos iniciais em residências da cidade e o primeiro batismo em
+                    junho daquele ano.</p>
+            </div>
+        </div>
+    </section>
+    <section id="mensagem" class="secao secao-bege">
+        <div class="container texto-centralizado">
+            <span class="tag-secao">Nos siga nas redes sociais</span>
+            <h2>Assista nossos cultos online</h2>
+            <p class="descricao-secao">Siga-nos em nossas redes sociais e assista a nossos cultos ao vivo!</p>
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="Inspiração/boas vindas.mp4" type="video/mp4">
+                    Seu navegador não suporta a reprodução de vídeos.
+                </video>
+            </div>
+        </div>
+    </section>
+    <!-- BLOCO 6A: PROGRAMAÇÃO SEMANAL -->
+    <section id="programacao" class="secao secao-clara">
+        <div class="container grid-agenda">
+            <div class="agenda-info">
+                <span class="tag-secao">Horários</span>
+                <h2>Nossa Programação</h2>
+                <p>Venha participar dos nossos cultos semanais!</p>
+            </div>
+
+            <div class="agenda-lista">
+                <div class="agenda-item">
+                    <span class="agenda-dia">Terça-feira • 19h30 às 20h30</span>
+                    <h3>Culto de Oração e Doutrina</h3>
+                </div>
+
+                <div class="agenda-item">
+                    <span class="agenda-dia">Quinta-feira • 19h00 às 20h00</span>
+                    <h3>Culto da Vitória</h3>
+                </div>
+
+                <div class="agenda-item">
+                    <span class="agenda-dia">Domingo • Manhã</span>
+                    <h3>Café da Manhã e Escola Bíblica Dominical</h3>
+                    <p>08h30 às 09h00 (Café da manhã) • 09h00 às 10h00 (EBD)</p>
+                </div>
+
+                <div class="agenda-item">
+                    <span class="agenda-dia">Domingo • 18h00 às 20h00</span>
+                    <h3>Culto da Família</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO 6B: MINISTÉRIOS E DEPARTAMENTOS -->
+    <section id="ministerios" class="secao secao-bege">
+        <div class="container">
+            <div class="texto-centralizado">
+                <span class="tag-secao">Envolva-se</span>
+                <h2>Nossos Ministérios</h2>
+                <p class="descricao-secao">Venha se engajar em nossos departamentos e experimente a alegria de servir e
+                    adorar a Deus!</p>
+            </div>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <h3>Ministério de Louvor</h3>
+                    <p>Nosso ministério de louvor é dedicado a adorar a Deus através da música e da expressão artística.
+                        Junte-se a nós para louvar e glorificar o nome do Senhor!</p>
+                </article>
+                <article class="card">
+                    <h3>Ministério de Jovens</h3>
+                    <p>Nosso ministério de jovens é um espaço para os jovens se conectarem com Deus e uns com os outros.
+                        Participe de nossas atividades e descubra o propósito que Deus tem para sua vida!</p>
+                </article>
+                <article class="card">
+                    <h3>Ministério Infantil</h3>
+                    <p>Nosso ministério infantil é dedicado a ensinar as crianças sobre o amor de Deus e os princípios
+                        da fé cristã. Traga seus filhos para aprenderem e crescerem na fé!</p>
+                </article>
+                <article class="card">
+                    <h3>Ministério de Mulheres</h3>
+                    <p>Nosso ministério de mulheres é um espaço para as mulheres se conectarem com Deus e entre si.
+                        Participe de nossas atividades e descubra o propósito que Deus tem para sua vida!</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <footer id="contato" class="rodape">
+        <div class="container grid-rodape">
+            <div class="rodape-marca">
+                <img src="img/rodape.jpeg" alt="Brasão do Ministério de Anápolis" class="rodape-logo">
+            </div>
+            <div class="rodape-coluna">
+                <h4>Onde Estamos</h4>
+                <p>Avenida Circular, St. Pedro Ludovico</p>
+            </div>
+            <div class="rodape-coluna">
+                <h4>Redes Sociais</h4>
+                <p><a href="https://www.instagram.com/ieadaspl?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==" target="_blank">Instagram: @ministeriodeanapolis</a></p>
+                <p><a href="https://www.facebook.com/ministeriodeanapolis" target="_blank">Facebook: Ministério de Anápolis</a></p>
+            </div>
+        </div>
+        <div class="rodape-base">
+            <p>&copy; 2026 Assembleia de Deus - Ministério Anápolis. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
